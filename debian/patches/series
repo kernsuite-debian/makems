@@ -1,0 +1,2 @@
+cmake-minimum-3.5.patch
+casacore-3.8-compat.patch

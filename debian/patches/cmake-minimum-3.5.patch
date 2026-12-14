@@ -1,0 +1,82 @@
+Description: CMake 4 removed compatibility with CMake < 3.5. Cap the policy
+ version at 3.29 so CMP0167 stays OLD and LOFAR's FindBoost wrapper still works.
+Author: KERN packaging <packaging@kernsuite.info>
+---
+Index: makems/LOFAR/CEP/CMakeLists.txt
+===================================================================
+--- makems.orig/LOFAR/CEP/CMakeLists.txt
++++ makems/LOFAR/CEP/CMakeLists.txt
+@@ -18,7 +18,7 @@
+ #  along with this program; if not, write to the Free Software
+ #  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ 
+-cmake_minimum_required(VERSION 2.6)
++cmake_minimum_required(VERSION 3.5...3.29)
+ 
+ ## ---------------------------------------------------------------------------
+ ## Preamble: set compilers
+Index: makems/LOFAR/CEP/MS/CMakeLists.txt
+===================================================================
+--- makems.orig/LOFAR/CEP/MS/CMakeLists.txt
++++ makems/LOFAR/CEP/MS/CMakeLists.txt
+@@ -18,7 +18,7 @@
+ #  along with this program; if not, write to the Free Software
+ #  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ 
+-cmake_minimum_required(VERSION 2.6)
++cmake_minimum_required(VERSION 3.5...3.29)
+ 
+ ## ---------------------------------------------------------------------------
+ ## Preamble: set compilers
+Index: makems/LOFAR/CMakeLists.txt
+===================================================================
+--- makems.orig/LOFAR/CMakeLists.txt
++++ makems/LOFAR/CMakeLists.txt
+@@ -18,7 +18,7 @@
+ #  along with this program; if not, write to the Free Software
+ #  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ 
+-cmake_minimum_required(VERSION 2.6)
++cmake_minimum_required(VERSION 3.5...3.29)
+ 
+ ## ---------------------------------------------------------------------------
+ ## Preamble: set compilers
+Index: makems/LOFAR/LCS/CMakeLists.txt
+===================================================================
+--- makems.orig/LOFAR/LCS/CMakeLists.txt
++++ makems/LOFAR/LCS/CMakeLists.txt
+@@ -18,7 +18,7 @@
+ #  along with this program; if not, write to the Free Software
+ #  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ 
+-cmake_minimum_required(VERSION 2.6)
++cmake_minimum_required(VERSION 3.5...3.29)
+ 
+ ## ---------------------------------------------------------------------------
+ ## Preamble: set compilers
+Index: makems/LOFAR/LCS/Common/CMakeLists.txt
+===================================================================
+--- makems.orig/LOFAR/LCS/Common/CMakeLists.txt
++++ makems/LOFAR/LCS/Common/CMakeLists.txt
+@@ -18,7 +18,7 @@
+ #  along with this program; if not, write to the Free Software
+ #  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ 
+-cmake_minimum_required(VERSION 2.6)
++cmake_minimum_required(VERSION 3.5...3.29)
+ 
+ ## ---------------------------------------------------------------------------
+ ## Preamble: set compilers
+Index: makems/LOFAR/LCS/Tools/CMakeLists.txt
+===================================================================
+--- makems.orig/LOFAR/LCS/Tools/CMakeLists.txt
++++ makems/LOFAR/LCS/Tools/CMakeLists.txt
+@@ -18,7 +18,7 @@
+ #  along with this program; if not, write to the Free Software
+ #  Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ 
+-cmake_minimum_required(VERSION 2.6)
++cmake_minimum_required(VERSION 3.5...3.29)
+ 
+ ## ---------------------------------------------------------------------------
+ ## Preamble: set compilers

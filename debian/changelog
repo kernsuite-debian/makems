@@ -1,3 +1,12 @@
+makems (1.5.6-2kern1) resolute; urgency=medium
+
+  [ Athanaseus Javas Ramaila ]
+  * Build for resolute with CMake 4 and casacore 3.8.
+  * Fix the Maintainer field.
+  * Depend on casacore-data.
+
+ -- KERN packaging <packaging@kernsuite.info>  Wed, 02 Dec 2026 07:34:18 +0200
+
 makems (1.5.6-1kern1) noble; urgency=medium
 
   [ Athanaseus Javas Ramaila ]

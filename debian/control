@@ -1,14 +1,14 @@
 Source: makems
 Section: science
 Priority: extra
-Maintainer: KERN Suite <KERN packaging <packaging@kernsuite.info>
+Maintainer: KERN packaging <packaging@kernsuite.info>
 Build-Depends: debhelper-compat (= 13), cmake, casacore-dev (>= 3.0~), libboost-dev
 Standards-Version: 4.6.2.0
 Homepage: https://github.com/ska-sa/makems
 
 Package: makems
 Architecture: any
-Depends: ${shlibs:Depends}, ${misc:Depends}
+Depends: ${shlibs:Depends}, ${misc:Depends}, casacore-data
 Description: tool to create empty Measurement Sets
  Makems creates a MeasurementSet by filling in all metadata, while the data
  columns are filled with zeroes. Optionally the columns like MODEL_DATA needed
